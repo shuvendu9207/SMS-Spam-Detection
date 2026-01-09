@@ -59,18 +59,36 @@ The trained model performed strongly on the test dataset.
 
 The model showed excellent precision, ensuring almost no false positives, and strong performance across recall and F1-score.
 
-## 📦 File Structure
+## 🔄 Workflow
 
-SMS-Spam-Detection
-├── sms_spam_dataset.csv
-├── sms_spam_detection.py
-└── README.md
+                ┌─────────────┐
+                │   Dataset   │
+                └──────┬──────┘
+                       │
+         ┌─────────────▼─────────────┐
+         │     Text Preprocessing     │
+         └─────────────┬─────────────┘
+                       │
+                ┌──────▼──────┐
+                │   TF-IDF    │
+                └──────┬──────┘
+                       │
+                ┌──────▼──────┐
+                │ Model Train │
+                └──────┬──────┘
+                       │
+                ┌──────▼──────┐
+                │ Evaluation  │
+                └──────┬──────┘
+                       │
+                ┌──────▼──────┐
+                │ Prediction  │
+                └─────────────┘
+
 
 ## Contact
 
 If you have any questions or suggestions regarding the project, feel free to reach out:
 
-**Shuvendu Kumar Mohapatra**  
-Email: **shuvendukumarmohapatra92@gmail.com**
 **Shuvendu Kumar Mohapatra**  
 Email: **shuvendukumarmohapatra92@gmail.com**
