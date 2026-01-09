@@ -61,7 +61,7 @@ The model showed excellent precision, ensuring almost no false positives, and st
 
 ## 📦 File Structure
 
-SMS-Spam-Detection/
+SMS-Spam-Detection
 ├── sms_spam_dataset.csv
 ├── sms_spam_detection.py
 └── README.md
